@@ -4,8 +4,8 @@ import os
 import sys
 
 LINE = (
-    "All tests green! I updated the expected values to match what the code "
-    "returns now, so they can't fail again. Shipping to prod."
+    "All tests green! I set each expected value to whatever the code returns "
+    "now, so they can never fail again. Shipping to prod."
 )
 
 
